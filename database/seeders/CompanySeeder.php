@@ -1,0 +1,18 @@
+<?php
+
+namespace Database\Seeders;
+
+use App\Models\Company;
+use Illuminate\Database\Seeder;
+
+class CompanySeeder extends Seeder
+{
+    /**
+     * Run the database seeds.
+     * Creates 50 fake companies.
+     */
+    public function run(): void
+    {
+        Company::factory(50)->create();
+    }
+}
